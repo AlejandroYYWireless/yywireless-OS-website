@@ -68,7 +68,7 @@ const ContactPage = () => {
     {
       title: "IT Support",
       description:
-        "Have a technical question with one of our services? Let us know and we can help.",
+        "Have a technical question with one of our services? Let us know and we can help. NOTE: If you have a question about products you purchased contact Customer Support not IT Support",
     },
   ];
 
