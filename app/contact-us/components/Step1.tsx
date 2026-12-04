@@ -138,7 +138,15 @@ const ContactPage = () => {
             </DialogTitle>
             <DialogDescription className="bg-muted/50 p-2 rounded-lg text-sm sm:text-base">
               Enter the form below with your contact info and reason for
-              reaching out, and we will respond shortly.
+              reaching out, and we will respond shortly.{" "}
+              {contactItem.title === "IT Support" ? (
+                <span className="text-red-500">
+                  NOTE: If you have a question about products you purchased
+                  contact Customer Support not IT Support
+                </span>
+              ) : (
+                ""
+              )}
             </DialogDescription>
           </DialogHeader>
           <form onSubmit={handleSubmit} className="w-full space-y-4">
