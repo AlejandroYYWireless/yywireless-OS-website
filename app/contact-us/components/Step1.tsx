@@ -65,11 +65,6 @@ const ContactPage = () => {
       description:
         "Interested in selling or recycling with us? Send your inquiries here and we will get back to you soon.",
     },
-    {
-      title: "IT Support",
-      description:
-        "Have a technical question with one of our services? Let us know and we can help. NOTE: If you have a question about products you purchased contact Customer Support not IT Support",
-    },
   ];
 
   const FormDialog = ({
@@ -139,14 +134,6 @@ const ContactPage = () => {
             <DialogDescription className="bg-muted/50 p-2 rounded-lg text-sm sm:text-base">
               Enter the form below with your contact info and reason for
               reaching out, and we will respond shortly.{" "}
-              {contactItem.title === "IT Support" ? (
-                <span className="text-red-500">
-                  NOTE: If you have a question about products you purchased
-                  contact Customer Support not IT Support
-                </span>
-              ) : (
-                ""
-              )}
             </DialogDescription>
           </DialogHeader>
           <form onSubmit={handleSubmit} className="w-full space-y-4">

@@ -23,7 +23,6 @@ const Contact = () => {
     "MARKETING",
     "CAREER",
     "SELL / RECYCLE TO US",
-    "IT SUPPORT",
   ];
 
   const FormDialog = ({ contactType }: { contactType: string }) => {
@@ -88,14 +87,6 @@ const Contact = () => {
             <DialogDescription className="bg-muted/50 p-2 rounded-lg text-sm sm:text-base">
               Enter the form below with your email and reason for contacting and
               we will reach out to you very soon.{" "}
-              {contactType === "IT SUPPORT" ? (
-                <span className="text-red-500">
-                  NOTE: If you have a question about products you purchased
-                  contact Customer Support not IT Support
-                </span>
-              ) : (
-                ""
-              )}
             </DialogDescription>
           </DialogHeader>
           <form onSubmit={handleSubmit} className="w-full space-y-2">
